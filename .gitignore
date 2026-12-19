@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Next.js build outputs
+.next/
+frontend/.next/
+out/
+frontend/out/
+build/
+
+# Misc
+.DS_Store
+*.pem
+npm-debug.log*
+.env*
+!.env.example
