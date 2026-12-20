@@ -14,6 +14,10 @@ export const metadata: Metadata = {
   title: "NEXVORA Clinic | Modern Automated Healthcare & Patient Portal",
   description:
     "NEXVORA General Clinic Automation System — Book appointments, explore medical services, meet specialist doctors, and access your digital patient portal.",
+  icons: {
+    icon: "/favicon.png",
+    apple: "/images/logo-square.png",
+  },
 };
 
 export default function RootLayout({

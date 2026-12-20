@@ -3,7 +3,7 @@ import { Clock, Mail, MapPin, Phone, ShieldCheck } from "lucide-react";
 
 export function Footer() {
   return (
-    <footer className="bg-[#0F172A] text-slate-300">
+    <footer className="bg-[#0F172A] text-slate-300 print:hidden">
       <div className="mx-auto max-w-[1480px] px-4 py-14 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-5">
           {/* Brand */}

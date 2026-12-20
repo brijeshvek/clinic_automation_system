@@ -11,6 +11,7 @@ const navLinks = [
   { href: "/services", label: "Services" },
   { href: "/doctors", label: "Doctors" },
   { href: "/facilities", label: "Facilities" },
+  { href: "/patient-portal", label: "Patient Portal" },
   { href: "/contact", label: "Contact" },
 ];
 
@@ -19,7 +20,7 @@ export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur-md print:hidden">
       <div className="mx-auto flex h-16 max-w-[1480px] items-center justify-between px-3 sm:px-4 lg:px-6">
         <Link href="/" className="flex items-center gap-2.5">
           <img
